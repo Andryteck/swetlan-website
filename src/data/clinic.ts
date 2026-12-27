@@ -713,6 +713,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       { id: "tap-back-trapez", name: "Тейпирование: спина + трапеция", duration: "30 мин", price: 60, priceLabel: "60 BYN" },
       { id: "tap-lumbar-back", name: "Тейпирование: поясница + спина", duration: "30 мин", price: 70, priceLabel: "70 BYN" },
       { id: "tap-posture", name: "Тейпирование: осанка", duration: "30 мин", price: 70, priceLabel: "70 BYN" },
+      { id: "tap-other", name: "Тейпирование: другие зоны", duration: "по зоне", price: null, priceLabel: "По запросу" },
     ],
   },
 ];
