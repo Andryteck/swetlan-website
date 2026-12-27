@@ -55,7 +55,7 @@ export default function SpecialistsPage() {
                 }
                 className="mt-5 w-full border border-ink py-2.5 text-[11px] uppercase tracking-[0.15em] text-ink hover:bg-brand hover:border-brand hover:text-white transition-colors cursor-pointer"
               >
-                Записаться к {spec.name}
+                Записаться к {spec.nameDative}
               </button>
             </div>
           </article>
